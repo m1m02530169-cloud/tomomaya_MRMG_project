@@ -1,0 +1,62 @@
+{
+    "candle": {
+        "best_layer": 80,
+        "best_auc": 0.9284,
+        "avg_time_ms": 81305.62
+    },
+    "capsules": {
+        "best_layer": 61,
+        "best_auc": 0.8804,
+        "avg_time_ms": 31736.72
+    },
+    "cashew": {
+        "best_layer": 0,
+        "best_auc": 0.9768,
+        "avg_time_ms": 19249.37
+    },
+    "chewinggum": {
+        "best_layer": 173,
+        "best_auc": 0.9615,
+        "avg_time_ms": 119551.62
+    },
+    "fryum": {
+        "best_layer": 24,
+        "best_auc": 0.964,
+        "avg_time_ms": 20375.68
+    },
+    "macaroni1": {
+        "best_layer": 164,
+        "best_auc": 0.8147,
+        "avg_time_ms": 361664.68
+    },
+    "macaroni2": {
+        "best_layer": 136,
+        "best_auc": 0.7461,
+        "avg_time_ms": 56626.82
+    },
+    "pcb1": {
+        "best_layer": 112,
+        "best_auc": 0.9457,
+        "avg_time_ms": 196675.17
+    },
+    "pcb2": {
+        "best_layer": 151,
+        "best_auc": 0.9703,
+        "avg_time_ms": 367122.69
+    },
+    "pcb3": {
+        "best_layer": 105,
+        "best_auc": 0.8356,
+        "avg_time_ms": 57220.69
+    },
+    "pcb4": {
+        "best_layer": 164,
+        "best_auc": 0.9746,
+        "avg_time_ms": 371897.86
+    },
+    "pipe_fryum": {
+        "best_layer": 4,
+        "best_auc": 0.9247,
+        "avg_time_ms": 19724.15
+    }
+}

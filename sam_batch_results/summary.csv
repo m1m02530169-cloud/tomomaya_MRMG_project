@@ -1,0 +1,16 @@
+class,image,status,chosen_idx,chosen_score
+candle,0000,selected,1,0.872415884577295
+candle,0001,selected,1,0.9346237828885474
+candle,0002,selected,1,0.8660311612560443
+candle,0003,selected,1,0.9129727661265387
+candle,0004,selected,1,0.9153082701896131
+capsules,000,selected,0,0.8637623697846001
+capsules,001,selected,0,0.850039774902037
+capsules,002,skipped,,
+capsules,003,selected,0,0.8554178476220601
+capsules,004,selected,0,0.8227672560383972
+cashew,000,skipped,,
+cashew,001,skipped,,
+cashew,002,skipped,,
+cashew,003,selected,1,0.8504735149564937
+cashew,004,skipped,,

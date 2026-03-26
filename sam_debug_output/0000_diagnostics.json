@@ -1,0 +1,29 @@
+{
+  "image": "/home/tomomaya/visa/visa_dataset/candle/train/normal/pict/0000.JPG",
+  "masks": [
+    {
+      "idx": 0,
+      "sam_score": 0.7672998309135437,
+      "area_ratio": 0.1734793080271412,
+      "centroid_dist_norm": 0.18531039112726105,
+      "edge_ratio": 0.42842190632753907,
+      "contrast": 143.2730551628176
+    },
+    {
+      "idx": 1,
+      "sam_score": 0.8149547576904297,
+      "area_ratio": 0.17022468313916272,
+      "centroid_dist_norm": 0.1950961143012653,
+      "edge_ratio": 0.8674961145599261,
+      "contrast": 141.87787188190708
+    },
+    {
+      "idx": 2,
+      "sam_score": 0.7264087200164795,
+      "area_ratio": 0.13112317564972475,
+      "centroid_dist_norm": 0.11093821534888483,
+      "edge_ratio": 0.20796913629198446,
+      "contrast": 43.42869109426854
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "candle": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.8977460869392431,
+    "chosen_distribution": {
+      "1": 10
+    }
+  },
+  "capsules": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.8450319078806515,
+    "chosen_distribution": {
+      "0": 9,
+      "1": 1
+    }
+  },
+  "cashew": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.8458517235826717,
+    "chosen_distribution": {
+      "0": 2,
+      "1": 8
+    }
+  },
+  "chewinggum": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.8174628018674694,
+    "chosen_distribution": {
+      "1": 10
+    }
+  },
+  "fryum": {
+    "total": 10,
+    "selected": 9,
+    "skipped": 1,
+    "avg_score": 0.9834271285962264,
+    "chosen_distribution": {
+      "0": 8,
+      "1": 1
+    }
+  },
+  "macaroni1": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.8009896224456122,
+    "chosen_distribution": {
+      "2": 10
+    }
+  },
+  "macaroni2": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.9080540019415487,
+    "chosen_distribution": {
+      "0": 10
+    }
+  },
+  "pcb1": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.9278303007178683,
+    "chosen_distribution": {
+      "0": 10
+    }
+  },
+  "pcb2": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.9068348311922045,
+    "chosen_distribution": {
+      "0": 10
+    }
+  },
+  "pcb3": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.9222441306752334,
+    "chosen_distribution": {
+      "0": 10
+    }
+  },
+  "pcb4": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.9352364298049052,
+    "chosen_distribution": {
+      "0": 10
+    }
+  },
+  "pipe_fryum": {
+    "total": 10,
+    "selected": 10,
+    "skipped": 0,
+    "avg_score": 0.8010481246280111,
+    "chosen_distribution": {
+      "2": 10
+    }
+  }
+}

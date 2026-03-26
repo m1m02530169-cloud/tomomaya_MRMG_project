@@ -1,0 +1,12 @@
+{
+  "cashew": {
+    "total": 5,
+    "selected": 5,
+    "skipped": 0,
+    "avg_score": 0.8443393572391873,
+    "chosen_distribution": {
+      "0": 2,
+      "1": 3
+    }
+  }
+}

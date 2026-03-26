@@ -1,0 +1,29 @@
+{
+  "candle": {
+    "total": 5,
+    "selected": 5,
+    "skipped": 0,
+    "avg_score": 0.9002703730076076,
+    "chosen_distribution": {
+      "1": 5
+    }
+  },
+  "capsules": {
+    "total": 5,
+    "selected": 4,
+    "skipped": 1,
+    "avg_score": 0.8479968120867736,
+    "chosen_distribution": {
+      "0": 4
+    }
+  },
+  "cashew": {
+    "total": 5,
+    "selected": 1,
+    "skipped": 4,
+    "avg_score": 0.8504735149564937,
+    "chosen_distribution": {
+      "1": 1
+    }
+  }
+}

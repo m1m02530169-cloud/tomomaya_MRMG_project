@@ -1,0 +1,11 @@
+# 巨大なディレクトリを除外
+models/
+ResNet50Reduce_LOG/
+# インストーラーや重いバイナリを除外
+*.deb
+*.pth
+*.pkl
+# キャッシュを除外
+__pycache__/
+.vscode/
+.vscode-server/

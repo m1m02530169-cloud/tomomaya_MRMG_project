@@ -1,0 +1,69 @@
+{
+  "h": 1168,
+  "w": 1284,
+  "bbox": [
+    193.0,
+    175.0,
+    1091.0,
+    992.0
+  ],
+  "chosen_score": 0.9209796507749674,
+  "chosen_idx": 1,
+  "chosen_is_inverted": false,
+  "candidates": [
+    {
+      "idx": 1,
+      "sam_score": 1.0,
+      "area_score": 0.8982176209037809,
+      "centroid_score": 0.7327258146149227,
+      "edge_score": 0.8761816960131515,
+      "contrast_score": 1.0,
+      "combined_score": 0.9209796507749674
+    },
+    {
+      "idx": 2,
+      "sam_score": 0.9539509370036467,
+      "area_score": 0.8688724121556162,
+      "centroid_score": 0.9733685327290912,
+      "edge_score": 0.05514942515630636,
+      "contrast_score": 1.0,
+      "combined_score": 0.8096325509153915
+    },
+    {
+      "idx": 2,
+      "sam_score": 1.0,
+      "area_score": 0.0,
+      "centroid_score": 0.9931077669034788,
+      "edge_score": 1.0,
+      "contrast_score": 1.0,
+      "combined_score": 0.7989661650355219
+    },
+    {
+      "idx": 0,
+      "sam_score": 1.0,
+      "area_score": 0.0,
+      "centroid_score": 0.962736232108858,
+      "edge_score": 0.9743062191492028,
+      "contrast_score": 1.0,
+      "combined_score": 0.7905563676887091
+    },
+    {
+      "idx": 1,
+      "sam_score": 1.0,
+      "area_score": 0.0,
+      "centroid_score": 0.9693044626138482,
+      "edge_score": 0.23428043188035555,
+      "contrast_score": 1.0,
+      "combined_score": 0.6805377341741304
+    },
+    {
+      "idx": 0,
+      "sam_score": 0.0,
+      "area_score": 0.9580413056328092,
+      "centroid_score": 0.8178630435219589,
+      "edge_score": 0.16196842925881305,
+      "contrast_score": 1.0,
+      "combined_score": 0.4385829820436776
+    }
+  ]
+}
